@@ -1,0 +1,26 @@
+{
+  "expo": {
+    "name": "PhotoCut PS",
+    "slug": "photocut-ps",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "android": {
+      "package": "com.cheefkids.photocutps",
+      "permissions": [
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE",
+        "READ_MEDIA_IMAGES"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-media-library",
+        {
+          "photosPermission": "Autoriser PhotoCut PS à enregistrer vos images retouchées.",
+          "savePhotosPermission": "Autoriser PhotoCut PS à sauvegarder dans la galerie."
+        }
+      ]
+    ]
+  }
+}
